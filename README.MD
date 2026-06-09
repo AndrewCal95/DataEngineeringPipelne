@@ -15,7 +15,7 @@ ESERCIZIO 3 : Data Visualization (Reporting)
 
 ESERCIZIO 4 : Real-Time Streaming
 
-E' stata inoltre realizzata una simulazione locale (simulazione_streaming.py)
+Inoltre è stata realizzata una simulazione locale (simulazione_streaming.py)
 per comprendere e verificare il comportamento dello streaming senza utilizzare un cluster Hadoop.
 Scelta adottata per problemi di compatibilità dell'ambiente Windows.
 
